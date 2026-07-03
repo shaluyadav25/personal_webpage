@@ -1,0 +1,21 @@
+.p1{
+    background: linear-gradient(150deg,red,green);
+    padding: 1px;
+    margin: 1px;
+}
+.p2{
+    margin: 5px;
+    padding: 5px;
+}
+.skills{
+    display: flex;
+    gap: 20px;
+}
+.card{
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: rgb(123, 111, 95);
+    padding: 15px;
+    margin: 15px;
+    width: 90px;
+}
